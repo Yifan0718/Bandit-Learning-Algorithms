@@ -1,9 +1,9 @@
-# Performance Evaluation of Bandit Learning Algorithms
+# Performance Evaluation of Bandit Learning Algorithms - ShanghaiTech SI140A Fall 2024
 
 [![Python](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-> Course Project of ShanghaiTech SI140A Probability & Statistics for EECS (Fall 2024)
+> Course Project of ShanghaiTech SI140A Probability & Statistics for EECS
 
 ## TL;DR
 
